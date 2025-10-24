@@ -1,0 +1,16 @@
+# Ignore Python virtual environment
+chatScholar/
+venv/
+__pycache__/
+*.pyc
+
+# Ignore environment variables
+.env
+file.env
+
+# Ignore local data
+__data__/
+*.pdf
+
+# VS Code settings
+.vscode/
